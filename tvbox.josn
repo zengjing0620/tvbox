@@ -7,13 +7,13 @@
       "name": "高清线路"
     },
     {
-      //"url": "https://gh-proxy.org/raw.githubusercontent.com/zengjing0620/tvbox/refs/heads/main/4K-1.json",
-      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/4k-1.json",
+      "https://cdn.jsdelivr.net/gh/zengjing0620/tvbox@refs/heads/main/4K-1.json",
+      //"url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/4k-1.json",
       "name": "网盘扫码4K"
     },
     {
-      //"url": "https://gh-proxy.org/raw.githubusercontent.com/zengjing0620/tvbox/refs/heads/main/4K-2.json",
-      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/4k-2.json",
+      "https://cdn.jsdelivr.net/gh/zengjing0620/tvbox@refs/heads/main/4K-2.json",
+      //"url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/4k-2.json",
       "name": "网盘4K(第一次加载较慢)"
     },
     {
