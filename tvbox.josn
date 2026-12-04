@@ -1,0 +1,80 @@
+{
+  "urls": [
+    {
+      "url": "https://cdn.jsdelivr.net/gh/zengjing0620/tvbox@refs/heads/main/zy_video.json",
+      //"url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/zy_video.json",
+      //"url": "https://dl.kstore.dev/download/16458/ys/zy_video.json",
+      "name": "高清线路"
+    },
+    {
+      //"url": "https://gh-proxy.org/raw.githubusercontent.com/zengjing0620/tvbox/refs/heads/main/4K-1.json",
+      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/4k-1.json",
+      "name": "网盘扫码4K"
+    },
+    {
+      //"url": "https://gh-proxy.org/raw.githubusercontent.com/zengjing0620/tvbox/refs/heads/main/4K-2.json",
+      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/ys/4k-2.json",
+      "name": "网盘4K(第一次加载较慢)"
+    },
+    {
+      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/master/dm.json",
+      "name": "动漫"
+    },
+    {
+      "url": "http://www.饭太硬.cc/tv",
+      "name": "饭太硬"
+    },
+    {
+      "url": "http://www.y456y.com",
+      "name": "摸鱼儿"
+    },
+    {
+      "url": "https://xpb.mhfs.eu.org/ZJ/XPB/api.json",
+      "name": "XPB"
+    },
+    {
+      "url": "https://15487.kstore.space/%E6%BD%87%E6%B4%92.txt",
+      "name": "潇洒"
+    },
+    {
+      "url": "https://9763.kstore.vip/aowu.json",
+      "name": "嗷呜"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
+      "name": "小米"
+    },
+    {
+      "url": "http://宝盒接口.top",
+      "name": "宝盒"
+    },
+    {
+      "url": "https://jihulab.com/z-blog/xh2/raw/main/t.json",
+      "name": "荷城"
+    },
+    {
+      "url": "https://9280.kstore.vip/newwex.json",
+      "name": "王二小"
+    },
+    {
+      "url": "https://tv.xn--yhqu5zs87a.top",
+      "name": "菜妮丝"
+    },
+    {
+      "url": "http://mzrjk.top/唱戏",
+      "name": "戏曲"
+    },
+    {
+      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/master/kanqiu.json",
+      "name": "体育|看球"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/zengjing0620/tvbox/refs/heads/main/zy_4k.json",
+      "name": "网盘扫码4K-测试勿用"
+    },
+    {
+      "url": "https://raw.giteeusercontent.com/zengjing0620/tvbox/raw/master/test.json",
+      "name": "调试——勿用"
+    }
+  ]
+}
